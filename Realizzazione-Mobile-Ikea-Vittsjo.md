@@ -1,4 +1,4 @@
-# INTRODUZIONE 
+## Realizzazione base
 ### Per realizzare il mobile in questione bisogna avere un immagine di riferimento, successivamente procedere con la creazione dei componenti.
 ### Per la base del mobile creare un parallellepipedo e con l'opzione Edit Poly "Edges" creare dei segmenti che divideranno la superficie in 4, quindi dividire prima con l'opzione "Connect Setting" 
 ### Ora selezionare le nuove facce create che saranno le "braccia" della base e estruderle.
